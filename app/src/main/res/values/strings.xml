@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">LiveCatcher</string>
+    <string name="notification_listener_label">Rilevamento dirette LiveCatcher</string>
+
+    <string name="nav_creators">Creator</string>
+    <string name="nav_library">Libreria</string>
+    <string name="nav_settings">Impostazioni</string>
+
+    <string name="add_creator_hint">Nome utente del creator</string>
+    <string name="add_creator_button">Aggiungi</string>
+    <string name="creators_empty">Nessun creator monitorato. Aggiungine uno per iniziare.</string>
+
+    <string name="library_empty">Nessuna diretta salvata ancora.</string>
+
+    <string name="recording_notification_title">Registrazione in corso</string>
+    <string name="recording_notification_text">LiveCatcher sta registrando una diretta</string>
+
+    <string name="permission_notification_access_title">Accesso alle notifiche richiesto</string>
+    <string name="permission_notification_access_desc">Per rilevare automaticamente quando un creator va in diretta, LiveCatcher deve poter leggere le notifiche di sistema. Nessun contenuto viene letto: solo il titolo delle notifiche di TikTok e Instagram.</string>
+    <string name="permission_notification_access_button">Attiva nelle Impostazioni</string>
+
+    <string name="permission_screen_capture_desc">Per registrare lo schermo, Android richiede la tua conferma esplicita a ogni sessione. È una protezione di sistema che non può essere saltata.</string>
+</resources>
